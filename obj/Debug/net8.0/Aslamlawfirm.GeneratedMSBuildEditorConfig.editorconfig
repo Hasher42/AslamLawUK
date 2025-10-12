@@ -9,41 +9,113 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = Aslamlawfirm
 build_property.RootNamespace = Aslamlawfirm
-build_property.ProjectDir = D:\C#\Aslamlawfirm\Aslamlawfirm\
+build_property.ProjectDir = D:\C#\Aslamlawfirm\Aslamlawfirm5\Aslamlawfirm\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = D:\C#\Aslamlawfirm\Aslamlawfirm
+build_property.MSBuildProjectDirectory = D:\C#\Aslamlawfirm\Aslamlawfirm5\Aslamlawfirm
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[D:/C\#/Aslamlawfirm/Aslamlawfirm/Views/Home/Index.cshtml]
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/AboutUS.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBYm91dFVTLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/Appeals_Reviews.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBcHBlYWxzX1Jldmlld3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/Asylum_Human_Rights.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBc3lsdW1fSHVtYW5fUmlnaHRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/Attorney.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBdHRvcm5leS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/Bail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxCYWlsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/Blogs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxCbG9ncy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/CaseStudy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDYXNlU3R1ZHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/CaseStudyDetail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDYXNlU3R1ZHlEZXRhaWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/Complaints.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb21wbGFpbnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/General_Notices.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxHZW5lcmFsX05vdGljZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/C\#/Aslamlawfirm/Aslamlawfirm/Views/Home/Privacy.cshtml]
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/Leave_to_Enter.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxMZWF2ZV90b19FbnRlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/Leave_to_Remain.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxMZWF2ZV90b19SZW1haW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/ModernSlaveryStatement.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxNb2Rlcm5TbGF2ZXJ5U3RhdGVtZW50LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/Nationality_Passports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxOYXRpb25hbGl0eV9QYXNzcG9ydHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/PracticeArea.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcmFjdGljZUFyZWEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/C\#/Aslamlawfirm/Aslamlawfirm/Views/Shared/Error.cshtml]
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/SPONSOR_LICENSES_COMPLIANCE.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxTUE9OU09SX0xJQ0VOU0VTX0NPTVBMSUFOQ0UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Home/Terms_of_Business.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxUZXJtc19vZl9CdXNpbmVzcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/C\#/Aslamlawfirm/Aslamlawfirm/Views/Shared/_ValidationScriptsPartial.cshtml]
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/C\#/Aslamlawfirm/Aslamlawfirm/Views/_ViewImports.cshtml]
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/C\#/Aslamlawfirm/Aslamlawfirm/Views/_ViewStart.cshtml]
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/C\#/Aslamlawfirm/Aslamlawfirm/Views/Shared/_Layout.cshtml]
+[D:/C\#/Aslamlawfirm/Aslamlawfirm5/Aslamlawfirm/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-4rb3f0lr5o

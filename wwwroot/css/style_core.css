@@ -2156,7 +2156,7 @@ body.admin-bar .attorna-fixed-navigation.attorna-style-fixed, body.admin-bar .at
 }
 
 .attorna-page-title-wrap {
-    background-image: url(../../../../../../../../themes/attorna/images/page-title-background.jpg);
+    background-image: url(/Images/themes/attorna/images/page-title-background.jpg);
     background-position: center;
     background-size: cover;
     position: relative;
@@ -3632,7 +3632,7 @@ body.blog .attorna-single-article {
 }
 
 .attorna-blog-title-wrap {
-    background-image: url(../../../../../../../../themes/attorna/images/page-title-background.jpg);
+    background-image: url(/Images/themes/attorna/images/page-title-background.jpg);
     background-position: center;
     position: relative;
     background-size: cover;

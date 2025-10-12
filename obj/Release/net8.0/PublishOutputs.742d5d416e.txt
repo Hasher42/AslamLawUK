@@ -1,0 +1,7 @@
+C:\Users\Administrator\Downloads\Aslamlawfirm03\Aslamlawfirm\obj\Release\net8.0\PubTmp\Out\Aslamlawfirm.exe
+C:\Users\Administrator\Downloads\Aslamlawfirm03\Aslamlawfirm\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\Administrator\Downloads\Aslamlawfirm03\Aslamlawfirm\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\Administrator\Downloads\Aslamlawfirm03\Aslamlawfirm\obj\Release\net8.0\PubTmp\Out\Aslamlawfirm.dll
+C:\Users\Administrator\Downloads\Aslamlawfirm03\Aslamlawfirm\obj\Release\net8.0\PubTmp\Out\Aslamlawfirm.deps.json
+C:\Users\Administrator\Downloads\Aslamlawfirm03\Aslamlawfirm\obj\Release\net8.0\PubTmp\Out\Aslamlawfirm.runtimeconfig.json
+C:\Users\Administrator\Downloads\Aslamlawfirm03\Aslamlawfirm\obj\Release\net8.0\PubTmp\Out\Aslamlawfirm.pdb
